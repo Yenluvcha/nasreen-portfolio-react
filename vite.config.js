@@ -8,5 +8,6 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: '/nasreen-portfolio-react/',
+  // GitHub Pages serves from /nasreen-portfolio-react/, Netlify serves from the root
+  base: process.env.NETLIFY ? '/' : '/nasreen-portfolio-react/',
 })
